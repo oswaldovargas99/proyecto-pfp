@@ -1,0 +1,64 @@
+php artisan make:model Models/Informe
+
+php artisan make:model Models/Informe -mcr
+
+php artisan migrate:rollback
+php artisan migrate
+
+
+
+MODELO:
+php artisan make:model Informe
+
+php artisan make:controller InformeController --resource
+
+
+GENERAR TABLAS FORANEAS:
+php artisan make:migration create_pfp_categorias_mejoras_table
+php artisan make:migration create_pfp_criterios_snp_table
+php artisan make:migration create_pfp_tipos_beneficiarios_table
+
+
+GENERAR SEEDERS:
+php artisan make:seeder PfpCategoriasMejorasSeeder
+php artisan make:seeder PfpCriteriosSnpSeeder
+php artisan make:seeder PfpTiposBeneficiariosSeeder
+
+COMANDOS:
+php artisan migrate
+
+CREAR
+php artisan db:seed --class=PfpCategoriasMejorasSeeder
+php artisan db:seed --class=PfpCriteriosSnpSeeder
+php artisan db:seed --class=PfpTiposBeneficiariosSeeder
+
+REFRESCAR SEEDERS:
+php artisan migrate:fresh --seed
+
+EJECUTAR LOS SEEDERS:
+php artisan db:seed
+
+
+resources/views/usuario/informe/
+    ├── create.blade.php
+    ├── edit.blade.php
+    ├── index.blade.php
+    └── form.blade.php
+
+
+php artisan tinker
+>>> \DB::table('pfp_categorias_mejoras')->get();
+>>> \DB::table('pfp_criterios_snp')->get();
+>>> \DB::table('pfp_tipos_beneficiarios')->get();
+
+
+CREAR LOS MODELOS:
+php artisan make:model CategoriaMejora
+php artisan make:model CriterioPnpc
+php artisan make:model TipoBeneficiario
+
+LINK PARA ADJUNTOS
+php artisan storage:link
+
+BORRAR HISTORIAL DEL PROYECTO
+php artisan optimize:clear

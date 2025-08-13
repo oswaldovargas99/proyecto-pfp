@@ -1,0 +1,10 @@
+composer global require laravel/installer
+
+setx PATH "%PATH%;%USERPROFILE%\AppData\Roaming\Composer\vendor\bin"
+
+cd nombre-proyecto
+npm install
+npm run dev
+
+
+npm install && npm run dev

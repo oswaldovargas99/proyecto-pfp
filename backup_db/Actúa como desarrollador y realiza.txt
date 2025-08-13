@@ -1,0 +1,48 @@
+Actúa como desarrollador y realiza el siguiente proyecto con Laravel 11,  en cual tendrá las siguientes características:
+
+-Login: 3 Niveles de privilegios (Usuario = 1, Coordinador de Posgrado =2, Administrador del Sistema = 3) cada sesión con Dashboard y formularios
+
+
+-Header: (Nombre de Usuario y código) botón de cerrar sesión
+
+-Footer: (Descripción de la Coordinación) iconos de redes sociales
+
+ETAPA 1 - Captura información de Formularios
+Nivel (Usuario = 1)
+Formularios (Datos, Solicitud, Adjuntar Documentación, Informe, Imprimir Solicitud PDF)
+Fase 1: Formulario de Datos (Te proporcionare la información cuando estemos en esta etapa)
+Fase 2: Formulario de Solicitud (Te proporcionare la información cuando estemos en esta etapa)
+Fase 3: Formulario de Anexos (Te proporcionare la información cuando estemos en esta etapa)
+Fase 4: Formulario de Datos (Te proporcionare la información cuando estemos en esta etapa)
+
+ETAPA 2 - Ve solicitudes de su Centro Universitario
+Nivel (Coordinador de Posgrado = 2) (Te proporcionare la información cuando estemos en esta etapa)
+CRUD - Solicitudes (Te proporcionare la información cuando estemos en esta etapa)
+CRUD - Informes (Te proporcionare la información cuando estemos en esta etapa)
+
+ETAPA 2 - Administra módulos e información del sistema
+Nivel (Administrador del sistema = 3) (Te proporcionare la información cuando estemos en esta etapa)
+CRUD - Solicitudes (Te proporcionare la información cuando estemos en esta etapa)
+CRUD - Informes (Te proporcionare la información cuando estemos en esta etapa)
+CRUD - Centros Universitarios (Te proporcionare la información cuando estemos en esta etapa)
+
+
+/sistema-pfp
+│
+├── app/
+│   └── Http/
+│       └── Middleware/
+│           └── RolMiddleware.php
+├── resources/
+│   └── views/
+│       └── dashboard/
+│           ├── usuario.blade.php
+│           ├── coordinador.blade.php
+│           └── admin.blade.php
+│       └── layouts/
+│           └── app.blade.php (con Header/Footer personalizados)
+├── routes/
+│   └── web.php (con rutas por roles)
+├── database/
+│   └── migrations/
+│       └── create_users_table.php (modificado con `rol` y `codigo`)

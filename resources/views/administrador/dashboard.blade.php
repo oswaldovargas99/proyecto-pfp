@@ -1,0 +1,9 @@
+<x-app-layout>
+    <x-slot name="header">
+        <h2 class="text-xl font-semibold text-gray-800 leading-tight">Dashboard Administrador</h2>
+    </x-slot>
+
+    <div class="py-6 px-4 max-w-7xl mx-auto">
+        <p>Bienvenido, administrador.</p>
+    </div>
+</x-app-layout>

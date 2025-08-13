@@ -1,0 +1,71 @@
+
+composer create-project laravel/laravel inventarios_laravel
+
+
+C:\laravel\proyecto_cgipv
+
+cd C:\laravel\proyecto_cgipv
+php artisan serve
+
+
+composer global require laravel/installer
+
+setx PATH "%PATH%;%USERPROFILE%\AppData\Roaming\Composer\vendor\bin"
+
+cd nombre-proyecto
+npm install
+npm run dev
+
+
+npm install && npm run dev
+
+
+
+| Rol               | Email                 | Contraseña       |
+| ----------------- | --------------------- | ---------------- |
+| **Administrador** | `admin@pfp.com`       | `admin123`       |
+| **Coordinador**   | `coordinador@pfp.com` | `coordinador123` |
+| **Usuario**       | `usuario@pfp.com`     | `usuario123`     |
+
+
+Oficio y solicitud
+Acta de la Junta Académica
+Carta de no adeudo
+P3e
+Complemento P3e
+Informe de actividades PFP
+
+
+
+CAMBIARL EL IDIOMA (ESPAÑOL)
+composer require laravel-lang/common
+php artisan lang:add es
+
+CONFIGURAR
+ 'timezone' => 'America/Mexico_City',
+
+Aquí te dejo una versión del formulario con accordion, utilizando Alpine.js (ya incluido por defecto en Laravel Breeze y Jetstream).
+
+✅ Recomendación
+Después de clonar o instalar tu proyecto de Laravel 11, sigue este flujo:
+C:\xampp\htdocs\proyecto-pfp
+composer install
+cp .env.example .env
+php artisan key:generate
+npm install
+npm run dev
+
+LINKS
+# Luego vuelve a crearlo
+php artisan storage:link
+
+
+# Elimina el enlace simbólico actual (solo si no sirve)
+rmdir public\storage
+
+
+
+
+PERMISOS A LA CARPETA:
+chmod -R 755 storage
+chmod -R 755 public/storage

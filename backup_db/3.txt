@@ -1,0 +1,42 @@
+-FACTORES EXTERNOS
+-CAUSAS
+-FACTORES INTERNOS 
+-CAUSAS		
+
+
+
+id
+clave_posgrado
+nombre_posgrado
+coordinador_posgrado
+genero
+nivel_academico
+centro_universitario
+estatus
+anio
+convocatoria
+
+php artisan make:controller Admin/ProgramaPosgradoController --resource
+
+
+Listo. Se generaron correctamente las siguientes vistas para el CRUD de programas de posgrado en la carpeta resources/views/administrador/programas/:
+
+index.blade.php: listado con tabla y botones de acción.
+
+show.blade.php: detalle completo de un programa.
+
+create.blade.php: formulario para registrar nuevo.
+
+edit.blade.php: formulario para editar existente.
+
+form.blade.php: plantilla reutilizable del formulario con validaciones y selects.
+
+
+grep -r "class ProgramaPosgradoController" app/Http/Controllers
+
+composer dump-autoload
+php artisan config:clear
+php artisan route:clear
+php artisan view:clear
+
+composer dump-autoload -o

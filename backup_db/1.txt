@@ -1,0 +1,136 @@
+
+✅ Estructura del formulario "Solicitud"
+Por favor, indícame qué campos debe contener este formulario. Algunos ejemplos típicos pueden ser:
+
+Fecha de solicitud (Type Date)
+Modalidad (Type Select) Modalidad 1, Modalidad 2
+Objetivo (Type TextArea)
+Justificación (Type TextArea)
+Resultados Esperados (Type TextArea)
+
+Lista (Type Check)
+Tabla
+Seleccionar en la columna de la izquierda los temas a los que se dirige el apoyo solicitado
+*Publicaciones y presentación de ponencias en congresos en coautoría profesores y alumnos del posgrado correspondiente.
+*Incorporación de alumnos en proyectos de investigación liderados por profesores del posgrado correspondiente.
+*Acciones para contar con suficientes solicitudes de ingreso que permita alcanzar la matrícula necesaria para la apertura del programa de posgrado.
+*Desarrollo de actividades de retribución social.
+*Incremento de la eficiencia terminal.
+*Vinculación con otras instituciones de educación y de otros sectores (social, económico, ambiental, gubernamental, salud, etcétera).
+*Movilidad de profesores y alumnos, así como acciones de internacionalización del currículo con instituciones nacionales e internacionales.
+*Desarrollo capacidades tecnológicas, operativas y/o de formación para la implementación de modelos híbridos de enseñanza.
+*Mejora del diseño curricular poniendo énfasis en la justificación y pertinencia científica y social del programa.
+*Seguimiento de egresados basados en la interacción continua y la formación de redes de cooperación y acción.
+
+
+📌 También dime:
+¿El formulario será visible solo para el rol Usuario (rol = 1)?
+si, solo Rol 1
+
+¿Quieres que se almacene en una nueva tabla? ¿Ya existe? ¿Cuál es su nombre?
+una nueva Tabla, solicitud
+
+¿Se requiere vista de edición igual que en Datos Generales?
+Si
+
+
+
+
+------------------------------------------
+
+php artisan config:clear
+php artisan cache:clear
+php artisan view:clear
+php artisan route:clear
+php artisan clear-compiled
+
+✅ Esto limpiará:
+
+Configuración en caché
+
+Caché general
+
+Caché de vistas
+
+Caché de rutas
+
+Archivos compilados
+---------------------------------
+
+🔹 Opción 1: Cambia la política en la terminal de VS Code
+1️⃣ En la terminal de VS Code, escribe:
+
+powershell
+Copiar
+Editar
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+👉 Esto aplica solo mientras tengas abierta esa terminal (no es permanente, ni riesgoso).
+
+2️⃣ Luego ejecuta:
+
+bash
+Copiar
+Editar
+npm run dev
+
+
+composer require maatwebsite/excel
+
+
+
+SET FOREIGN_KEY_CHECKS = 0;
+
+TRUNCATE TABLE pfp_solicitudes_temas;
+TRUNCATE TABLE pfp_solicitudes;
+TRUNCATE TABLE pfp_datos_generales;
+TRUNCATE TABLE pfp_documentaciones;
+TRUNCATE TABLE pfp_rubros_solicitados;
+TRUNCATE TABLE pfp_otros_rubros;
+TRUNCATE TABLE pfp_informes;
+
+SET FOREIGN_KEY_CHECKS = 1;
+
+
+SELECT s.id, dg.centro_universitario, s.created_at
+FROM pfp_solicitudes s
+JOIN pfp_datos_generales dg ON s.usuario_id = dg.user_id
+WHERE dg.centro_universitario = [ID_del_coordinador]
+AND YEAR(s.created_at) = 2025;
+
+
+pfp_solicitudes_temas
+
+pfp_solicitudes
+
+pfp_datos_generales
+
+pfp_documentaciones
+
+pfp_rubros_solicitados
+
+pfp_otros_rubros
+
+pfp_informes
+
+
+
+<!-- DataTables CSS y JS + Buttons -->
+<link rel="stylesheet" href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css">
+<link rel="stylesheet" href="https://cdn.datatables.net/buttons/2.4.1/css/buttons.dataTables.min.css">
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.datatables.net/1.13.4/js/jquery.dataTables.min.js"></script>
+<script src="https://cdn.datatables.net/buttons/2.4.1/js/dataTables.buttons.min.js"></script>
+<script src="https://cdn.datatables.net/buttons/2.4.1/js/buttons.flash.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.1.3/jszip.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.1.53/pdfmake.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.1.53/vfs_fonts.js"></script>
+<script src="https://cdn.datatables.net/buttons/2.4.1/js/buttons.html5.min.js"></script>
+<script src="https://cdn.datatables.net/buttons/2.4.1/js/buttons.print.min.js"></script>
+
+
+
+SELECT s.id, s.usuario_id, s.created_at, dg.centro_universitario, dg.nombre_coordinador
+FROM pfp_solicitudes s
+JOIN pfp_datos_generales dg ON s.usuario_id = dg.user_id
+WHERE YEAR(s.created_at) = 2025
+AND dg.centro_universitario = 3;

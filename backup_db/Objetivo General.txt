@@ -1,0 +1,10 @@
+Objetivo General:
+
+Diseñar y desarrollar una plataforma tecnológica que centralice la gestión de la convocatoria del Programa de Fortalecimiento del Posgrado (PFP), garantizando el cumplimiento de las reglas de operación y facilitando la captura, organización y disponibilidad de la información requerida por los distintos actores involucrados en el proceso.
+
+Pregunta de Investigación:
+¿Cuáles son los requisitos técnicos y operativos necesarios para implementar con éxito una plataforma tecnológica que mejore la gestión de datos y automatice procesos en un órgano administrativo universitario en el marco de la convocatoria PFP?
+
+
+Como Medir los Objetivos 
+Se miden mediante los KPI´s

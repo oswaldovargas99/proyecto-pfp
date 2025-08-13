@@ -1,0 +1,42 @@
+
+
+DATOS GENERALES
+
+Datos del Posgrado
+-Centro Uniersitario (Type Select) CUCEI, CUCEA, CUCS etc
+-Nombre del Posgrado
+-Nivel Académico del Posgrado (Type Select) Maestría, Especialidad, Doctorado
+-Orientación del Posgrado (Type Select) Investigación, Especializante
+-Modalidad (Type Select) A Distancia, Escolarizada, SemiEscolarizada
+
+
+Datos del Coordinador
+-Código (Type Text)
+-Clave SNP (Type Text)
+-Nombre del Coordinador (Type Text)
+-Correo Institucional (Type correo)
+-Correo Alternativo (Type correo)
+-Teléfono (Type Text)
+-Extensión (Type Text)
+-Celular (Type Text)
+
+Datos del Asistente
+-Nombre del Asistente (Type Text)
+-Correo del asistente (Type correo)
+-Teléfono (Type Text)
+-Extensión (Type Text)
+-Celular (Type Text)
+
+
+
+LIBRERIA PARA PDF
+composer require barryvdh/laravel-dompdf
+
+BORRAR TODAS LAS TABLAS Y SU CONTENIDO:
+php artisan migrate:fresh
+
+
+php artisan make:middleware RolMiddleware
+
+CONTROLLER ADMIN
+php artisan make:controller AdminController

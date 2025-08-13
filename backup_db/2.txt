@@ -1,0 +1,40 @@
+Nombre del Coordinador | Código
+
+php artisan migrate
+php artisan migrate:fresh
+
+php artisan make:migration drop_solicituds_table
+
+
+php artisan tinker
+DB::statement('DROP TABLE IF EXISTS solicituds');
+
+php artisan migrate:rollback
+
+php artisan migrate:fresh
+
+🔄 1. Limpiar la caché de la aplicación
+bash
+Copiar
+php artisan cache:clear
+📜 2. Limpiar la caché de rutas
+bash
+Copiar
+php artisan route:clear
+🧭 3. Limpiar la caché de configuración
+bash
+Copiar
+php artisan config:clear
+🖼️ 4. Limpiar la caché de vistas compiladas
+bash
+Copiar
+php artisan view:clear
+🧰 También puedes usar:
+bash
+Copiar
+php artisan optimize:clear
+Este comando borra todas las cachés anteriores (config, ruta, vista, etc.) de una sola vez. Es el más usado para asegurarte de que todo está limpio.
+
+
+
+php artisan route:list

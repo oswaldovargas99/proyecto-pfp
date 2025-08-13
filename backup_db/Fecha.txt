@@ -1,0 +1,14 @@
+Fecha
+Categoría Mejora
+Criterio SNP
+Tipo Beneficiario
+Número de Beneficiarios
+Monto Destinado
+Impacto Académico
+Concepto Gasto
+Actividad Realizada
+Comentarios
+
+                    <x-nav-link :href="route('documentacion.create')" :active="request()->routeIs('documentacion.create')">
+                        {{ __('RUBROS') }}
+                    </x-nav-link>

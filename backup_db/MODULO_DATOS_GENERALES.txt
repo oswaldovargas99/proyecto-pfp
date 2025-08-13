@@ -1,0 +1,70 @@
+Actúa como desarrollador y vamos a modificar el modulo de Datos Generales el cual deberá tener las siguientes tablas foráneas relacionadas y vinculados a los siguientes Labels del Formulario además de ordenar el código en la siguiente ruta: resources/views/usuario/datos-generales/
+
+TABLAS FORANEAS:
+pfp_centros_unversitarios
+pfp_programas_posgrados
+pfp_niveles_posgrados
+pfp_orientaciones
+pfp_modalidades
+pfp_niveles_academicos
+
+DATOS DEL POSGRADO:
+Labels (Select)
+-centro_universitario -> Tabla (pfp_centros_unversitarios)
+-nombre_posgrado -> Tabla (pfp_programas_posgrados)
+-nivel_academico -> Tabla (pfp_niveles_academicos)
+-orientacion -> Tabla (pfp_orientaciones)
+-modalidad -> Tabla (pfp_modalidades)
+
+DATOS DEL COORDINADOR:
+-nivel_academico -> Tabla (pfp_niveles_academicos) Agregar
+
+Te voy a compartir los archivos para modificar el modelo, Controller, rutas y agregar las bases de datos foráneas y los sedes, no cambies el FrontEnd en parte del diseño solo BackEnd
+
+
+
+CENTROS UNIVERSITARIOS:
+id
+nombre_rector
+centro_universitario  
+siglas
+dirección
+teléfonos
+sitio_web
+colonia
+codigo_postal
+municipio
+estado
+país
+vigente
+
+
+NIVELES ACADEMICOS:
+id
+nivel_academico
+
+ORIENTACION:
+id
+orientacion
+descripcion
+
+
+MODALIDADES:
+id
+modalidad
+
+PROGRAMAS POSGRADO:
+id
+clave_posgrado
+nombre_posgrado
+coordinador_posgrado
+genero
+nivel_academico
+centro_universitario
+estatus
+anio
+convocatoria
+
+NIVELES DE ESTUDIOS:
+
+
